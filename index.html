@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cena de Cumpleaños - Cande</title>
+  <!-- Fuentes elegantes similares al diseño original -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Alex+Brush&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Formulario principal para enviar todas las respuestas juntas -->
+  <form action="https://formspree.io/f/mppaygqz" method="POST" class="invitation-container">
+
+    <!-- SECCIÓN 1: PORTADA -->
+    <section class="page page-1">
+      <h2 class="subtitle-serif">ESTAS INVITADA A MI</h2>
+      <h1 class="title-main">CENA <span class="de-text">de</span></h1>
+      <h1 class="title-script">cumpleaños</h1>
+
+      <!-- Elementos decorativos / fotos -->
+      <img src="velas_torta.png" class="deco-center" alt="Ilustración Torta" />
+      <img src="foto_caja.png" class="photo photo-top-left" alt="Foto niña caja" />
+      <img src="foto_disfraz.png" class="photo photo-top-right" alt="Foto niña disfraz" />
+      <img src="foto_sonrisa.png" class="photo photo-bottom-left" alt="Foto niña sonrisa" />
+      <img src="foto_flores.png" class="photo photo-bottom-right" alt="Foto niña flores" />
+    </section>
+
+    <!-- SECCIÓN 2: CUÁNDO, DÓNDE Y CONFIRMACIÓN -->
+    <section class="page page-2">
+      <img src="velas_torta.png" class="deco-mini" alt="Ilustración mini" width="100px"/>
+
+      <h2 class="title-script-large">¿Cuándo?</h2>
+      <p class="text-serif bold">SÁBADO 29 DE AGOSTO</p>
+      <p class="text-serif">20:30 PM</p>
+
+      <h2 class="title-script-large">¿Dónde?</h2>
+      <p class="text-serif address">
+        INDEPENDENCIA N 414 ENTRE<br />
+        FERELLA Y DON BOSCO,<br />
+        ENSENADA
+      </p>
+
+      <div class="form-card">
+        <h3 class="form-title">confirmar asistencia</h3>
+        
+        <input type="email" name="email" placeholder="GMAIL / EMAIL" required class="input-field" />
+        
+        <select name="asistencia" class="input-field" required>
+          <option value="" disabled selected>ASISTO / NO ASISTO</option>
+          <option value="Asisto">Asisto</option>
+          <option value="No Asisto">No asisto</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: PREGUNTAS Y PLAYLIST -->
+    <section class="page page-3">
+      <img src="velas_torta.png" class="deco-mini" alt="Ilustración mini" />
+
+      <h2 class="title-script-medium">¿Te gustan / comes pastas?</h2>
+      <div class="card-small">
+        <select name="comes_pastas" class="input-field" required>
+          <option value="" disabled selected>SI / NO</option>
+          <option value="Si">Sí</option>
+          <option value="No">No</option>
+        </select>
+      </div>
+
+      <h2 class="title-script-medium">Agregá canciones a la playlist</h2>
+      <div class="playlist-box">
+        <a href="https://open.spotify.com/playlist/2IobgWs1ONP7Q878JCdOac?si=RVNe-6ORQaSaFEUwL4eZ8A&utm_source=copy-link&pt=4a66202b444aebe9c103b0d5afe7e57e&pi=dRfUKzw1T8mhR" target="_blank" class="btn-playlist"> ABRIR PLAYLIST</a>
+      </div>
+
+      <button type="submit" class="btn-submit">ENVIAR RESPUESTA</button>
+
+      <img src="foto_disfraz.png" class="photo photo-footer" alt="Foto niña disfraz" />
+      <p class="footer-sign">TE ESPERO, CANDE.</p>
+    </section>
+
+  </form>
+
+</body>
+</html>
